@@ -25,11 +25,11 @@
 const donaciones = [
   { nombre: "kent Mayer", deposito: 60, obtenido: 60, fecha: "18/12/2026", destino: "Lic. ACG ALANIZ", estado: "Completado", via: "Efectivo", gastos: 60 },
   { nombre: "Mc", deposito: 400, obtenido: 0, fecha: "17/12/2026", destino: "", estado: "En espera de transferencia", via: "Transfer", gastos: 0 },
-  { nombre: "CK", deposito: 100, obtenido: 0, fecha: "20/11/2026", destino: "", estado: "En espera de transferencia", via: "Transfer", gastos: 0 },
-  { nombre: "JJ", deposito: 75, obtenido: 0, fecha: "12/02/2026", destino: "", estado: "En espera de transferencia", via: "GCI", gastos: 0 },
-  { nombre: "KM", deposito: 10, obtenido: 0, fecha: "16/12/2026", destino: "", estado: "En espera de transferencia", via: "GCI", gastos: 0 },
-  { nombre: "KMc", deposito: 10, obtenido: 0, fecha: "16/12/2026", destino: "", estado: "En espera de transferencia", via: "GCI", gastos: 0 },
-  { nombre: "A3A", deposito: 40, obtenido: 40, fecha: "12/12/2026", destino: "Pagos dominio website", estado: "Completado", via: "Credit Card", gastos: 40 },
+  { nombre: "Christina Knutson", deposito: 100, obtenido: 0, fecha: "20/11/2026", destino: "", estado: "En espera de transferencia", via: "Transfer", gastos: 0 },
+  { nombre: "Jesslyn Jobe", deposito: 75, obtenido: 0, fecha: "12/02/2026", destino: "", estado: "En espera de transferencia", via: "GCI", gastos: 0 },
+  { nombre: "K Mo", deposito: 10, obtenido: 0, fecha: "16/12/2026", destino: "", estado: "En espera de transferencia", via: "GCI", gastos: 0 },
+  { nombre: "K Mc", deposito: 10, obtenido: 0, fecha: "16/12/2026", destino: "", estado: "En espera de transferencia", via: "GCI", gastos: 0 },
+  { nombre: "A3A", deposito: 40, obtenido: 40, fecha: "12/12/2026", destino: "Pagos dominio website", estado: "Completado", via: "Card", gastos: 40 },
   // { nombre: "Ejemplo", deposito: 0, obtenido: 0, fecha: "01/01/2026", destino: "Ejemplo", estado: "Pendiente", via: "-", gastos: 0 },
 ];
 
