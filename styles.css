@@ -72,13 +72,15 @@ header {
 }
 
 .nav-logo {
-    height: 50px; /* Hacemos que la imagen se ajuste a la altura de la barra */
-    width: auto;  /* El ancho se ajustará automáticamente */
+    height: 50px;
+    /* Hacemos que la imagen se ajuste a la altura de la barra */
+    width: auto;
+    /* El ancho se ajustará automáticamente */
     object-fit: cover;
-    
+
     /* TRUCO: Si la imagen es muy alta y quieres que se vea bien sin deformarse: */
     /* Esto recortará la imagen para que sea cuadrada o rectangular si fuerzas el ancho */
-    /* object-fit: cover; */ 
+    /* object-fit: cover; */
 }
 
 .hamburger {
@@ -98,7 +100,7 @@ header {
 /* Hero Section BackGround*/
 .hero {
     background-image: linear-gradient(rgba(44, 122, 123, 0.7), rgba(44, 122, 123, 0.7)),
-                      url('media/riovista.jpg');
+        url('media/riovista.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -433,6 +435,7 @@ footer p {
         opacity: 0;
         transform: translateY(30px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -556,15 +559,17 @@ footer p {
     }
 
     .seccion-descargas {
-    padding: 50px 20px;
-    text-align: center;
+        padding: 50px 20px;
+        text-align: center;
     }
 
     .lista-botones {
         display: flex;
-        flex-direction: column; /* Uno debajo del otro */
+        flex-direction: column;
+        /* Uno debajo del otro */
         align-items: center;
-        gap: 15px; /* Espacio entre botones */
+        gap: 15px;
+        /* Espacio entre botones */
         margin-top: 20px;
     }
 
@@ -573,15 +578,18 @@ footer p {
         color: white;
         padding: 15px 30px;
         text-decoration: none;
-        border-radius: 50px; /* Bordes redondeados */
+        border-radius: 50px;
+        /* Bordes redondeados */
         font-weight: bold;
         transition: background 0.3s;
         width: 100%;
-        max-width: 400px; /* Ancho máximo del botón */
+        max-width: 400px;
+        /* Ancho máximo del botón */
     }
 
     .btn-link:hover {
-        background-color: #1a4f50; /* Un verde más oscuro al pasar el mouse */
+        background-color: #1a4f50;
+        /* Un verde más oscuro al pasar el mouse */
     }
 }
 
@@ -594,142 +602,733 @@ footer p {
 /* ===============================
    EXHIBIDOR 3D
 =============================== */
-.gallery-exhibitor{
-    display:flex;
-    justify-content:center;
-    gap:25px;
-    perspective:1000px;
-    padding:30px 10px;
-    flex-wrap:wrap;
+.gallery-exhibitor {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    perspective: 1000px;
+    padding: 30px 10px;
+    flex-wrap: wrap;
 }
-.gallery-exhibitor .revista-img{
-    width:100%;
-    max-width:200px;
-    height:auto;
-    border-radius:4px;
-    box-shadow:-6px 8px 18px rgba(0,0,0,.35);
-    transition:transform .3s ease, box-shadow .3s ease;
-    cursor:zoom-in;
+
+.gallery-exhibitor .revista-img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: -6px 8px 18px rgba(0, 0, 0, .35);
+    transition: transform .3s ease, box-shadow .3s ease;
+    cursor: zoom-in;
 }
-.gallery-exhibitor .revista-img:hover{
-    transform:rotateY(-10deg) translateY(-8px) scale(1.06);
-    box-shadow:-10px 14px 25px rgba(0,0,0,.45);
+
+.gallery-exhibitor .revista-img:hover {
+    transform: rotateY(-10deg) translateY(-8px) scale(1.06);
+    box-shadow: -10px 14px 25px rgba(0, 0, 0, .45);
 }
 
 /* ===============================
    VISOR (MODAL) CON SCROLL + ZOOM
 =============================== */
-#imageModal{
-    display:none;
-    position:fixed;
-    inset:0;                 /* top/right/bottom/left = 0 */
-    width:100vw;
-    height:100vh;
-    z-index:99999;
-    background:rgba(0,0,0,.92);
+#imageModal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    /* top/right/bottom/left = 0 */
+    width: 100vw;
+    height: 100vh;
+    z-index: 99999;
+    background: rgba(0, 0, 0, .92);
     /* ⚠️ sin backdrop-filter: en algunos navegadores recorta el contenido */
 }
-#imageModal.active{ display:block; }
+
+#imageModal.active {
+    display: block;
+}
 
 /* Área desplazable: aquí ocurre el scroll vertical y horizontal */
-.modal-scroll{
-    position:absolute;
-    inset:0;
-    overflow:auto;                      /* ← la clave para recorrer el documento */
-    -webkit-overflow-scrolling:touch;   /* scroll suave en iOS */
-    padding:60px 15px 40px;             /* deja aire bajo la barra de botones */
-    text-align:center;
-    scrollbar-width:thin;
-    scrollbar-color:#888 transparent;
+.modal-scroll {
+    position: absolute;
+    inset: 0;
+    overflow: auto;
+    /* ← la clave para recorrer el documento */
+    -webkit-overflow-scrolling: touch;
+    /* scroll suave en iOS */
+    padding: 60px 15px 40px;
+    /* deja aire bajo la barra de botones */
+    text-align: center;
+    scrollbar-width: thin;
+    scrollbar-color: #888 transparent;
 }
-.modal-scroll::-webkit-scrollbar{ width:10px; height:10px; }
-.modal-scroll::-webkit-scrollbar-thumb{ background:#777; border-radius:6px; }
-.modal-scroll::-webkit-scrollbar-thumb:hover{ background:#aaa; }
+
+.modal-scroll::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+.modal-scroll::-webkit-scrollbar-thumb {
+    background: #777;
+    border-radius: 6px;
+}
+
+.modal-scroll::-webkit-scrollbar-thumb:hover {
+    background: #aaa;
+}
 
 /* La imagen: por defecto ancho legible, NO limitada por la altura */
-#imageModal .modal-content{
-    display:block;
-    margin:0 auto;
-    width:auto;
-    max-width:none;      /* anula cualquier max-width heredado de tu CSS */
-    max-height:none;     /* ❌ nada de 90vh: si no, no se puede leer */
-    height:auto;
-    border-radius:4px;
-    box-shadow:0 5px 30px rgba(0,0,0,.6);
-    background:#fff;
-    cursor:grab;
-    user-select:none;
-    -webkit-user-drag:none;
-    transition:width .15s ease;
+#imageModal .modal-content {
+    display: block;
+    margin: 0 auto;
+    width: auto;
+    max-width: none;
+    /* anula cualquier max-width heredado de tu CSS */
+    max-height: none;
+    /* ❌ nada de 90vh: si no, no se puede leer */
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 5px 30px rgba(0, 0, 0, .6);
+    background: #fff;
+    cursor: grab;
+    user-select: none;
+    -webkit-user-drag: none;
+    transition: width .15s ease;
 }
-#imageModal .modal-content.grabbing{ cursor:grabbing; }
+
+#imageModal .modal-content.grabbing {
+    cursor: grabbing;
+}
 
 /* Modo "ajustar a pantalla" */
-#imageModal .modal-content.fit{
-    width:auto !important;
-    max-width:95% !important;
-    max-height:calc(100vh - 110px) !important;
-    cursor:zoom-in;
+#imageModal .modal-content.fit {
+    width: auto !important;
+    max-width: 95% !important;
+    max-height: calc(100vh - 110px) !important;
+    cursor: zoom-in;
 }
 
 /* Barra de herramientas */
-.modal-toolbar{
-    position:absolute;
-    top:0; left:0; right:0;
-    height:52px;
-    display:flex;
-    align-items:center;
-    justify-content:flex-end;
-    gap:8px;
-    padding:0 16px;
-    background:linear-gradient(to bottom, rgba(0,0,0,.75), transparent);
-    z-index:5;
+.modal-toolbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 0 16px;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, .75), transparent);
+    z-index: 5;
 }
-.tool-btn{
-    background:rgba(255,255,255,.12);
-    border:1px solid rgba(255,255,255,.25);
-    color:#fff;
-    font-size:20px;
-    line-height:1;
-    width:38px; height:38px;
-    border-radius:50%;
-    cursor:pointer;
-    display:flex; align-items:center; justify-content:center;
-    transition:background .2s ease, transform .2s ease;
+
+.tool-btn {
+    background: rgba(255, 255, 255, .12);
+    border: 1px solid rgba(255, 255, 255, .25);
+    color: #fff;
+    font-size: 20px;
+    line-height: 1;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background .2s ease, transform .2s ease;
 }
-.tool-btn:hover{ background:rgba(255,255,255,.3); transform:scale(1.1); }
-.close-btn{ font-size:26px; background:rgba(255,71,87,.25); border-color:rgba(255,71,87,.6); }
-.close-btn:hover{ background:#ff4757; }
-.zoom-level{ color:#fff; font-size:13px; min-width:48px; text-align:center; opacity:.85; }
+
+.tool-btn:hover {
+    background: rgba(255, 255, 255, .3);
+    transform: scale(1.1);
+}
+
+.close-btn {
+    font-size: 26px;
+    background: rgba(255, 71, 87, .25);
+    border-color: rgba(255, 71, 87, .6);
+}
+
+.close-btn:hover {
+    background: #ff4757;
+}
+
+.zoom-level {
+    color: #fff;
+    font-size: 13px;
+    min-width: 48px;
+    text-align: center;
+    opacity: .85;
+}
 
 /* Bloquea el scroll del fondo mientras el visor está abierto */
-body.modal-open{ overflow:hidden; }
+body.modal-open {
+    overflow: hidden;
+}
 
 /* Móvil */
-@media (max-width:600px){
-    .modal-scroll{ padding:56px 0 20px; }
-    #imageModal .modal-content{ width:100%; }
+@media (max-width:600px) {
+    .modal-scroll {
+        padding: 56px 0 20px;
+    }
+
+    #imageModal .modal-content {
+        width: 100%;
+    }
 }
 
 /*movimiento al carusel de imagenes*/
 /* Transición suave del carousel */
 .carousel-item {
-  transition: transform 1.2s ease-in-out !important;
+    transition: transform 1.2s ease-in-out !important;
 }
 
 /* Indicadores personalizados */
 .carousel-indicators button {
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
 }
 
 /*ajustes de imagenes del carrusel*/
 /* Limita la altura del carousel para evitar espacios gigantes */
 .img-carousel {
-  max-height: 500px;     /* Ajusta este valor si lo quieres más alto o bajo */
-  width: auto;
-  max-width: 100%;
-  object-fit: contain;   /* Mantiene la proporción de la imagen sin recortarla */
+    max-height: 500px;
+    /* Ajusta este valor si lo quieres más alto o bajo */
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    /* Mantiene la proporción de la imagen sin recortarla */
 }
 
+/* Ajustes para pantalla de donaciones*/
+
+/* ===== RESET & BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    min-height: 100vh;
+    padding: 20px;
+    color: #333;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* ===== ENCABEZADO ===== */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.header h1 {
+    color: #fff;
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.header h1 span {
+    background: linear-gradient(135deg, #f7971e, #ffd200);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.header p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1.05rem;
+}
+
+/* ===== TARJETAS DE RESUMEN ===== */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.summary-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    padding: 22px;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.summary-card:hover {
+    transform: translateY(-5px);
+}
+
+.summary-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+}
+
+.summary-card:nth-child(1)::before {
+    background: linear-gradient(90deg, #f7971e, #ffd200);
+}
+
+.summary-card:nth-child(2)::before {
+    background: linear-gradient(90deg, #00b09b, #96c93d);
+}
+
+.summary-card:nth-child(3)::before {
+    background: linear-gradient(90deg, #e44d26, #f16529);
+}
+
+.summary-card:nth-child(4)::before {
+    background: linear-gradient(90deg, #667eea, #764ba2);
+}
+
+.summary-card .icon {
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+}
+
+.summary-card .label {
+    font-size: 0.85rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.summary-card .value {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #2c3e50;
+}
+
+/* ===== SECCIONES ===== */
+.section {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 28px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+.section-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #f0f0f0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.section-title .emoji {
+    font-size: 1.5rem;
+}
+
+/* ===== FORMULARIOS ===== */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    outline: none;
+    background: #fafafa;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.15);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 70px;
+}
+
+/* ===== BOTONES ===== */
+.btn {
+    padding: 13px 28px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #00b09b, #96c93d);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(0, 176, 155, 0.4);
+}
+
+.btn-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 176, 155, 0.5);
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #e44d26, #f16529);
+    color: #fff;
+    padding: 8px 16px;
+    font-size: 0.82rem;
+    border-radius: 8px;
+}
+
+.btn-danger:hover {
+    transform: translateY(-1px);
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, #f7971e, #ffd200);
+    color: #fff;
+    padding: 8px 16px;
+    font-size: 0.82rem;
+    border-radius: 8px;
+}
+
+.btn-warning:hover {
+    transform: translateY(-1px);
+}
+
+.btn-block {
+    width: 100%;
+    justify-content: center;
+    margin-top: 18px;
+}
+
+/* ===== TABLA DE DONACIONES ===== */
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid #e8e8e8;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+thead {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+}
+
+thead th {
+    color: #fff;
+    padding: 15px 14px;
+    text-align: left;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+tbody tr {
+    transition: background 0.2s;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+tbody tr:hover {
+    background: #f8f9ff;
+}
+
+tbody td {
+    padding: 14px;
+    font-size: 0.92rem;
+    vertical-align: top;
+}
+
+/* ===== BADGES ===== */
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.badge-completado {
+    background: #d4edda;
+    color: #155724;
+}
+
+.badge-parcial {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.badge-pendiente {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* ===== SUB-DETALLE DE PAGOS ===== */
+.payment-detail {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin-top: 8px;
+    border-left: 3px solid #667eea;
+}
+
+.payment-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+    border-bottom: 1px dashed #ddd;
+    font-size: 0.83rem;
+}
+
+.payment-item:last-child {
+    border-bottom: none;
+}
+
+.payment-item .concepto {
+    font-weight: 600;
+    color: #555;
+}
+
+.payment-item .monto {
+    font-weight: 700;
+    color: #e44d26;
+}
+
+.no-payments {
+    color: #aaa;
+    font-style: italic;
+    font-size: 0.85rem;
+    padding: 5px 0;
+}
+
+/* ===== PORCENTAJE DE BARRA ===== */
+.progress-bar-container {
+    background: #e9ecef;
+    border-radius: 10px;
+    height: 10px;
+    overflow: hidden;
+    margin-top: 6px;
+}
+
+.progress-bar {
+    height: 100%;
+    border-radius: 10px;
+    transition: width 0.5s ease;
+}
+
+.progress-bar.alta {
+    background: linear-gradient(90deg, #00b09b, #96c93d);
+}
+
+.progress-bar.media {
+    background: linear-gradient(90deg, #f7971e, #ffd200);
+}
+
+.progress-bar.baja {
+    background: linear-gradient(90deg, #e44d26, #f16529);
+}
+
+/* ===== MENSAJE VACÍO ===== */
+.empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: #aaa;
+}
+
+.empty-state .empty-icon {
+    font-size: 3.5rem;
+    margin-bottom: 12px;
+}
+
+.empty-state p {
+    font-size: 1.05rem;
+}
+
+/* ===== NOTIFICACIONES TOAST ===== */
+.toast-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.toast {
+    padding: 16px 24px;
+    border-radius: 12px;
+    color: #fff;
+    font-weight: 600;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    animation: slideIn 0.4s ease, fadeOut 0.4s ease 2.6s forwards;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.toast-success {
+    background: linear-gradient(135deg, #00b09b, #96c93d);
+}
+
+.toast-error {
+    background: linear-gradient(135deg, #e44d26, #f16529);
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 1.5rem;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .summary-cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .summary-card .value {
+        font-size: 1.4rem;
+    }
+
+    body {
+        padding: 12px;
+    }
+
+    .section {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .summary-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== TÍTULOS CENTRADOS "HOW IT WORKS" / "ASÍ FUNCIONA" (donaciones) ===== */
+.how-title {
+    text-align: center;
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #2c3e50;
+    margin: 36px 0 14px;
+}
+
+.how-title:first-of-type {
+    margin-top: 8px;
+}
+
+.how-section p {
+    margin-bottom: 14px;
+    line-height: 1.65;
+}
+
+/* ===== IMPRESIÓN ===== */
+@media print {
+    body {
+        background: #fff;
+    }
+
+    .section,
+    .summary-card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+
+    .btn,
+    .form-section,
+    .toast-container {
+        display: none !important;
+    }
+}

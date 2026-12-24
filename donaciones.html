@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Registro público de donaciones recibidas, depósitos y pagos realizados del proyecto Río Guacimal">
+  <link rel="stylesheet" href="styles.css">
+  <title>Donaciones | Río Guacimal</title>
+</head>
+<body>
+  <div class="container">
+
+    <!-- ===== ENCABEZADO ===== -->
+    <div class="header">
+      <h1>📋 <span>Sistema de Donaciones</span></h1>
+      <p>Registro público de donaciones recibidas, depósitos y pagos realizados</p>
+    </div>
+
+    <!-- ===== EXPLICATIVO DEL PROYECTO DE DONACIONES ===== -->
+    <div class="section how-section">
+      <div class="section-title">
+        <span class="emoji">💡</span> Cómo funciona el sistema de donaciones
+      </div>
+      <h3 class="how-title">HOW YOUR DONATION WORKS</h3>
+      <p>If you donate through our sister organization, Global Community Initiatives (GCI):</p>
+
+      <p>1) The donation is made via Zeffy.
+      2) GCI notifies us immediately of the donation.
+      3) We wait until a minimum threshold is reached before requesting a transfer of the funds to the bank account of Asociación COMUNIDADES (our non-profit community organization in Costa Rica), as both the U.S. and Costa Rican banks charge a fee for each transfer.
+      4) Once the funds are received in the COMUNIDADES bank account, they are transferred directly to the lawyer(s) handling the case.</p>
+      <h3 class="how-title">ASÍ FUNCIONA SU DONACIÓN</h3>
+      <p>Si entra a través de nuestra organización hermana, Global Community Initiatives:</p>
+      <p>1) Donación entra a través de Zeffy
+      2) GCI nos notifica de inmediato de la donación
+      3) Esperamos a que haya un monto mínimo para solicitar la transferencia de la donación a la cuenta bancaria de la Asociación COMUNIDADES (nuestra organización comunitaria sin fines de lucro en Costa Rica) porque ambos bancos, el de los Estados y el de Costa Rica cobran un monto por cada transferencia
+      4) Una vez que se recibe en la cuenta bancaria de COMUNIDADES, se hacen transferencias directas a la o las abogadas que están llevando el caso</p>
+    </div>
+
+    <!-- ===== TARJETAS DE RESUMEN ===== -->
+    <div class="summary-cards">
+      <div class="summary-card">
+        <div class="icon">💰</div>
+        <div class="label">Total Depositos</div>
+        <div class="value" id="totalDepositos">$0.00</div>
+      </div>
+      <div class="summary-card">
+        <div class="icon">📈</div>
+        <div class="label">Total Obtenido</div>
+        <div class="value" id="totalObtenido">$0.00</div>
+      </div>
+      <div class="summary-card">
+        <div class="icon">💸</div>
+        <div class="label">Total Pagos</div>
+        <div class="value" id="totalPagos">$0.00</div>
+      </div>
+      <div class="summary-card">
+        <div class="icon">🏦</div>
+        <div class="label">Saldo Disponible</div>
+        <div class="value" id="saldoDisponible">$0.00</div>
+      </div>
+    </div>
+
+    <!-- ===== TABLA DE DONACIONES (datos fijos en donaciones.js) ===== -->
+    <div class="section">
+      <div class="section-title">
+        <span class="emoji">📋</span> Lista de Donaciones
+      </div>
+      <div class="table-wrapper">
+        <table id="tablaDonaciones">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Donante/Donor</th>
+              <th>Depósito/Amount</th>
+              <th>Obtenido/Obtained</th>
+              <th>Fecha/Date</th>
+              <th>destino/Destination</th>
+              <th>Estado/Status</th>
+              <th>Via/Via</th>
+            </tr>
+          </thead>
+          <tbody id="cuerpoTablaDonaciones">
+            <!-- Las filas se generan automáticamente desde donaciones.js -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="donaciones.js"></script>
+</body>
+</html>

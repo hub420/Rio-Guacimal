@@ -224,4 +224,5 @@ console.log('✅ Scripts cargados correctamente - Cuenca Verde');
     window.addEventListener('resize', () => {
         if (modal.classList.contains('active') && !modalImg.classList.contains('fit')) applyZoom();
     });
+
 })();
